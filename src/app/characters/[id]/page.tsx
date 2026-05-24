@@ -1,6 +1,5 @@
 "use client";
 
-import "./style.css";
 import api from "@/api/api";
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
@@ -65,37 +64,21 @@ const CharacterDetailPage = () => {
 
                 <h1>{character.name}</h1>
 
-                <p>
-                    <strong>ID:</strong> {character.id}
-                </p>
+                <p> <strong>ID:</strong> {character.id} </p>
 
-                <p>
-                    <strong>Status:</strong> {character.status}
-                </p>
+                <p> <strong>Status:</strong> {character.status} </p>
 
-                <p>
-                    <strong>Species:</strong> {character.species}
-                </p>
+                <p> <strong>Species:</strong> {character.species} </p>
 
-                <p>
-                    <strong>Gender:</strong> {character.gender}
-                </p>
+                <p> <strong>Gender:</strong> {character.gender} </p>
 
-                <p>
-                    <strong>Type:</strong> {character.type || "Sin tipo"}
-                </p>
+                <p> <strong>Type:</strong> {character.type || "Sin tipo"} </p>
 
-                <p>
-                    <strong>Origin:</strong> {character.origin.name}
-                </p>
+                <p> <strong>Origin:</strong> {character.origin.name} </p>
 
-                <p>
-                    <strong>Location:</strong> {character.location.name}
-                </p>
+                <p> <strong>Location:</strong> {character.location.name} </p>
 
-                <p>
-                    <strong>Created:</strong> {character.created}
-                </p>
+                <p> <strong>Created:</strong> {character.created} </p>
 
                 <div className="EpisodesContainer">
 
